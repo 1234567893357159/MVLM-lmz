@@ -12,7 +12,9 @@
 
 ## 当前：记忆库与世界模型
 
-[2026-11-27 C 阶段两卡 batch 80 训练](MEMORY_WORLD_C_BATCH80_TRAINING_20261127.md)：启动快照，实际进度以运行证据为准。
+[C/1000 三个标准测试集参数搜索](MEMORY_WORLD_C1000_TEST_SEARCH_20261201.md) 已于 2026-12-01 完成。结果覆盖 36 组、12,336 次完整视频评测，附完整 CSV 和同参数历史 B/4000 对照。
+
+[2026-11-27 C 阶段两卡 batch 80 训练](MEMORY_WORLD_C_BATCH80_TRAINING_20261127.md) 保留训练过程快照。
 
 [2026-11-27 C 阶段两卡 batch 80 容量短测](MEMORY_WORLD_C_BATCH80_CAPACITY_20261127.md)：两步完成；不是正式训练或精度结果。
 

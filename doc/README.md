@@ -12,6 +12,8 @@
 
 2026-11-24新增：[可靠记忆库M6正式实验记录](../reports/reproduction/RELIABLE_MEMORY_M6_RESULTS_20261124.md)，包含4000步训练、90视频候选验证、三测试集完整参数搜索、错误写入案例与旧XMem同视频参考。其标准测试搜索已完成，不能把开发验证75.4383与标准测试最高59.24/61.64/56.93混为同一口径。
 
+2026-12-01 更新：[C/1000 三个标准测试集参数搜索](../reports/reproduction/MEMORY_WORLD_C1000_TEST_SEARCH_20261201.md)，全部 36 组完成，附完整指标 CSV 和历史 B/4000 对照。
+
 工具导航：[项目工具与技能目录](TOOLS.md)。
 
 其他入口：[项目首页](../README.md) · [联合模型分支说明](../BRANCH_MEMORY_WORLD.md) · [SSH 与代理](../SSH_DESKTOP_PROXY.md) · [历史会话交接](../SESSION_HANDOFF.md)。
